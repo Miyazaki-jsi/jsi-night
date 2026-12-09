@@ -1,0 +1,7 @@
+{ "url": "https://hint-hirake.vercel.app/", "name": "hint-demo", "outDir": "../../assets", "lastMs": 1200,
+  "steps": [
+    {"start":true}, {"wait":1500}, {"click":"プレイ"}, {"wait":1700},
+    {"click":"次のヒントを開く"}, {"wait":1500}, {"click":"次のヒントを開く"}, {"wait":1500},
+    {"clickSel":"button[data-code]", "random":true}, {"wait":2200},
+    {"stop":true}
+  ] }

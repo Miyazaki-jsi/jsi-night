@@ -1,0 +1,10 @@
+{ "url": "https://japanese-super-words.vercel.app/?from=yt", "name": "jsw-demo", "outDir": "../../assets", "lastMs": 900,
+  "steps": [
+    {"click":"Got it"}, {"wait":600}, {"click":"Next"}, {"wait":600}, {"click":"Next"}, {"wait":600}, {"click":"Skip trip date"}, {"wait":1200},
+    {"scroll":[560,10]}, {"wait":300},
+    {"start":true}, {"wait":900}, {"click":"Try now"}, {"wait":1400},
+    {"click":"Random Study"}, {"wait":1000}, {"click":"開始"}, {"wait":1500}, {"expect":"1 / 5"},
+    {"click":"Listen"}, {"wait":1100}, {"click":"Learned"}, {"wait":1100},
+    {"click":"Still learning"}, {"wait":1100}, {"click":"Learned"}, {"wait":1300},
+    {"stop":true}
+  ] }

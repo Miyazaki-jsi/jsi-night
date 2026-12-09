@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>JSI NIGHT — Japanese Super Immersion</title>
+  <meta name="description" content="A quiet rainy night in Japan, lit only by kanji neon signs. Tools, games and lessons for learning Japanese — by Miyazaki, JAPANESE SUPER IMMERSION.">
+  <!-- 試作の間は検索に出さない（公開が決まったら外す） -->
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JSI NIGHT — Japanese Super Immersion">
+  <meta property="og:description" content="Look around a rainy night lit only by kanji neon signs. Tap a sign to find games, tools and lessons for learning Japanese.">
+  <meta property="og:image" content="https://jsi-night.pages.dev/assets/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://jsi-night.pages.dev/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="gl" aria-label="A dark rainy street with three neon kanji signs. Drag to look around."></canvas>
+
+  <canvas id="intro" aria-hidden="true" hidden></canvas>
+
+  <!-- 最初の画面 -->
+  <section id="start" class="screen" aria-labelledby="start-title">
+    <div class="start-inner">
+      <a class="eyebrow" href="https://youtube.com/@jsi55" target="_blank" rel="noopener" aria-label="JAPANESE SUPER IMMERSION on YouTube">JAPANESE SUPER IMMERSION</a>
+      <h1 id="start-title">JSI NIGHT</h1>
+      <button id="enter" class="btn btn-main" type="button"><span class="en">Enter</span><span class="ja">入る</span></button>
+      <p class="start-note">Sound on · 音ありで始まります</p>
+    </div>
+  </section>
+
+  <!-- 固定のボタン -->
+  <header id="bar" hidden>
+    <button id="allworks" class="btn btn-small" type="button"><span class="en">All works</span><span class="ja">作品一覧</span></button>
+    <button id="sound" class="btn btn-icon" type="button" aria-pressed="true" aria-label="Sound on / 音あり">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><g class="waves" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a8 8 0 0 1 0 11"/></g><path class="slash" d="M3 3l18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+
+  <!-- 店の中（作品一覧）。中身は src/list.js が作る -->
+  <section id="list" hidden aria-label="Works / 作品"></section>
+
+  <p id="word" role="status" aria-live="polite"><span class="furi"></span><span class="romaji"></span><span class="en"></span></p>
+  <p id="hint" role="status" aria-live="polite"><span class="en">Drag to look around. Tap a sign.</span><span class="ja">ドラッグで見回す・看板をタップ</span></p>
+  <div id="marks" aria-hidden="false"></div>
+  <nav id="signnav" aria-label="Signs"></nav>
+  <a id="jsi" href="https://youtube.com/@jsi55" target="_blank" rel="noopener" hidden aria-label="JSI on YouTube">JSI</a>
+
+  <noscript><p class="noscript">This site needs JavaScript. · このサイトにはJavaScriptが必要です。</p></noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
