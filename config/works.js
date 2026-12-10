@@ -152,6 +152,22 @@ export const WORKS = [
     cta: 'View on GitHub',
     ctaJa: 'GitHubで見る',
   },
+  {
+    id: 'today-words-source',
+    sign: 'ura',
+    kind: 'GITHUB',
+    name: 'Super Learning with Photos — Source code  写真で超学習の作り方',
+    image: 'assets/tw-demo-poster.jpg',
+    thumb: { title: 'Photos\nsource code', catch: '写真で超学習の作り方', bg: 'linear-gradient(135deg,#1b1f27,#07080b)', ink: '#ffffff' },
+    imageAlt: 'The Super Learning with Photos start screen',
+    en: 'In-browser AI that finds Japanese words in your photos — and how we measured its accuracy on 1,000+ photos.',
+    ja: '写真から日本語の単語を見つけるAI（ブラウザの中だけで動く）と、1,000枚以上での正解率の測り方',
+    langs: ['English', '日本語'],
+    note: 'Free & open source  /  無料・公開',
+    url: 'https://github.com/Miyazaki-jsi/today-words',
+    cta: 'View on GitHub',
+    ctaJa: 'GitHubで見る',
+  },
 ];
 
 // ---------------------------------------------------------------------------
