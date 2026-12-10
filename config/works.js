@@ -110,7 +110,7 @@ export const WORKS = [
   },
   {
     id: 'today-words',
-    sign: 'tools',
+    sign: 'learn',
     name: 'Super Learning with Photos  写真で超学習',
     image: 'assets/tw-demo-poster.jpg',
     video: 'assets/tw-demo.mp4', poster: 'assets/tw-demo-poster.jpg',
